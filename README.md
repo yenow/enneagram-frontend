@@ -1,29 +1,75 @@
-#  에니어그램 프런트엔드 (vue)
+# Nuxt Minimal Starter
 
-이 프로젝트는 Vue.js를 기반으로 개발된 프론트엔드 애플리케이션입니다.  
-주요 기능:
-- 에니어그램 
-- 다크 모드 지원
+Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
-###  기술 스택
-- Vue 3 
-- Nuxt.js
-- Pinia (상태 관리)
-- Tailwind CSS (스타일링) 
+## Setup
 
+Make sure to install dependencies:
 
-#  설치 및 실행 방법
+```bash
+# npm
+npm install
 
-### ○ 프로젝트 클론
+# pnpm
+pnpm install
 
-### ○ 패키지 설치
+# yarn
+yarn install
 
-### ○ 환경 변수 설정 .env.example 파일을 참고하여 .env 파일을 생성하세요.
+# bun
+bun install
+```
 
-### ○ 로컬 서버 실행
+## Development Server
 
-# ️API 연동 정보 (필요 시)
+Start the development server on `http://localhost:3000`:
 
-# 라이선스 및 기타 정보
-프로젝트 라이선스 (MIT, Apache 2.0 등)
-참고할 문서나 관련 링크
+```bash
+# npm
+npm run dev
+
+# pnpm
+pnpm dev
+
+# yarn
+yarn dev
+
+# bun
+bun run dev
+```
+
+## Production
+
+Build the application for production:
+
+```bash
+# npm
+npm run build
+
+# pnpm
+pnpm build
+
+# yarn
+yarn build
+
+# bun
+bun run build
+```
+
+Locally preview production build:
+
+```bash
+# npm
+npm run preview
+
+# pnpm
+pnpm preview
+
+# yarn
+yarn preview
+
+# bun
+bun run preview
+```
+
+Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
